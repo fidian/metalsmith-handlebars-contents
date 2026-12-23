@@ -95,6 +95,6 @@ This uses [metalsmith-plugin-kit](https://github.com/tests-always-included/metal
 Development
 -----------
 
-This plugin is licensed under the [MIT License][License] with an additional non-advertising clause.  See the [full license text][License] for information.
+This plugin is licensed under the [MIT License][License].  See the [full license text][License] for information.
 
 [handlebars-wax]: https://github.com/shannonmoeller/handlebars-wax
